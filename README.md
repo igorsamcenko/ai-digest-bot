@@ -25,7 +25,7 @@
 1. Залийте цей проект у свій репозиторій на GitHub:
    ```bash
    git init
-   git remote add origin https://github.com/igsamchenko-cmyk/ai-digest-bot.git
+   git remote add origin https://github.com/igorsamcenko/ai-digest-bot.git
    git branch -M main
    git add .
    git commit -m "Initial commit"
